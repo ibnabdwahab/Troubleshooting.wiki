@@ -9,13 +9,12 @@ If you have the below script (Default) in my earlier post, it came to my discove
 
 # -- Default -- 
 
-`$rgname = "xxxxxxxx"
+$rgname = "xxxxxxxx"
 $gwname = "xxxx"
 $storageAccountName = "xxxxxxxx"
 $containerName = "xxxxxxx"
 
 $rg = Get-AzResourceGroup -name $rgname
-
 $storageAccount = New-AzStorageAccount -ResourceGroupName $rgname -Name $storageAccountName -Location $rg.Location -SkuName "Standard_LRS"
 $key = Get-AzStorageAccountKey -ResourceGroupName $rgname -Name $storageAccountName
 $context = New-AzStorageContext -StorageAccountName $storageAccountName -StorageAccountKey $key[0].Value
@@ -30,13 +29,12 @@ Stop-AzVirtualNetworkGatewayPacketCapture -Name $gwname -ResourceGroupName $rgna
 
 # -- Modified -- 
 
-`$rgname = "xxxxxxxx"
+$rgname = "xxxxxxxx"
 $gwname = "xxxx"
 $storageAccountName = "xxxxxxxx"
 $containerName = "xxxxxxx"
 
 $rg = Get-AzResourceGroup -name $rgname
-
 $storageAccount = New-AzStorageAccount -ResourceGroupName $rgname -Name $storageAccountName -Location $rg.Location -SkuName "Standard_LRS"
 $key = Get-AzStorageAccountKey -ResourceGroupName $rgname -Name $storageAccountName
 $context = New-AzStorageContext -StorageAccountName $storageAccountName -StorageAccountKey $key[0].Value
