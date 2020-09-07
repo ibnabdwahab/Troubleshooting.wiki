@@ -2,7 +2,9 @@
 
 Network packet capture allows you to create capture sessions to track traffic to and from a virtual machine. Packet capture helps to diagnose network anomalies, both reactively, and proactively. Other uses include gathering network statistics, gaining information on network intrusions, to debug client-server communication, and much more. Being able to remotely trigger packet captures, eases the burden of running a packet capture manually on a desired virtual machine, which saves valuable time.
 In this article, you learn to capture network packet traversing Azure VNG using PowerShell script.
-Reference link: GatewayPacketCapture.
+
+Reference link: https://docs.microsoft.com/en-us/powershell/module/az.network/start-azvirtualnetworkgatewaypacketcapture?view=azps-4.6.1#example-2
+
 If you have the below script (Default) in my earlier post, it came to my discovery that it produces an empty capture within the container after the script ran its course but I was able to fix this problem in my next tweaked script (Modified).
 
 # -- Default -- 
